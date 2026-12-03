@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="19" height="24" viewBox="0 0 19 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Notifications" clip-path="url(#clip0_0_41)">
+<path id="Bell" d="M7.26471 3.09494C7.26471 0.968354 11.7353 0.968354 11.7353 3.09494C15.6471 4.15823 16.7647 6.28481 16.7647 10.538V14.7911L19 17.981V19.0443H0V17.981L2.23529 14.7911V10.538C2.23529 6.28481 3.35294 4.15823 7.26471 3.09494ZM6.70588 20.1076H12.2941C12.2941 23.2975 6.70588 23.2975 6.70588 20.1076Z" fill="#2E2E2E"/>
+<circle id="Unread indicator" cx="19.5" cy="0.5" r="3.5" fill="#3F74F9"/>
+</g>
+<defs>
+<clipPath id="clip0_0_41">
+<rect width="19" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>

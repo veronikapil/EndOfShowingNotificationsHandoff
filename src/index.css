@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'SF Pro Text:Regular';
+  src: url('/fonts/SF_Pro_Text-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'SF Pro Text:Medium';
+  src: url('/fonts/SF_Pro_Text-Medium.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+}
+@font-face {
+  font-family: 'SF Pro Text:Semibold';
+  src: url('/fonts/SF_Pro_Text-Semibold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+}
+@font-face {
+  font-family: 'SF Pro Text:Bold';
+  src: url('/fonts/SF_Pro_Text-Bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+}
+@font-face {
+  font-family: 'SF Pro Text:Regular Italic';
+  src: url('/fonts/SF_Pro_Text-Regular_Italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    background-color: #ffffff;
+    font-family: 'SF Pro Text:Regular', -apple-system, BlinkMacSystemFont, sans-serif;
+    height: 100%;
+    overflow: hidden;
+  }
+  #root {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ── Design-system token aliases ──────────────────────────────────────
+     These map short names onto the kit's CSS custom properties so that
+     Tailwind arbitrary-value classes (e.g. text-[var(--color-black)])
+     stay readable while still pointing at the single source of truth.   */
+  :root {
+    --color-black:        var(--colors\/neutral\/colortextbase, #000);
+    --color-text-disabled: rgb(122, 122, 122);   /* editor-confirmed disabled label value */
+  }
+}

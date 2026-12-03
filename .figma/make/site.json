@@ -1,0 +1,10 @@
+{
+  "description": "The app’s purpose and functionality aren’t specified in the available handoff, so its value to users cannot be described reliably.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
